@@ -24,11 +24,11 @@ export const Contact = () => {
             src={linkedin_icon}
             alt="LinkedIn icon"
           />
-          <a href="https://www.linkedin.com/in/alexjgkim">linkedin.com/alexjgkim</a>
+          <a href="https://www.linkedin.com/in/alexjgkim" target="_blank" rel="noopener noreferrer">linkedin.com/alexjgkim</a>
         </li>
         <li className={styles.link}>
           <img src={github_icon} alt="Github icon" />
-          <a href="https://github.com/alexjaegook">github.com/alexjaegook</a>
+          <a href="https://github.com/alexjaegook" target="_blank" rel="noopener noreferrer">github.com/alexjaegook</a>
         </li>
       </ul>
     </footer>
