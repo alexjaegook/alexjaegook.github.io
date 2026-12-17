@@ -2,7 +2,7 @@ import React from "react";
 import styles from "./Hero.module.css";
 
 // import of images
-import ProfilePicture from "/assets/hero/profile_picture.png"
+import ProfilePicture from "/assets/hero/profile_picture.webp"
 
 export const Hero = () => {
   return (
@@ -12,9 +12,14 @@ export const Hero = () => {
         <p className={styles.description}>
             I'm a ML Software Engineer at Apple 🍎. Passionate about learning and helping others! Feel free to reach out!
         </p>
-        <a href="mailto:alexjaegook@gmail.com" className={styles.contactBtn}>
-          Contact Me
-        </a>
+        <div className={styles.buttons}>
+          <a href="mailto:alexjaegook@gmail.com" className={styles.contactBtn}>
+            Contact Me
+          </a>
+          <a href="/resume.pdf" className={styles.resumeBtn} target="_blank" rel="noopener noreferrer">
+            Resume
+          </a>
+        </div>
       </div>
       <img
         src={ProfilePicture}

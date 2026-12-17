@@ -3,7 +3,7 @@ import React from 'react'
 import styles from "./About.module.css";
 
 // import pictures
-import aboutImage from "/assets/about/me_with_tree.png";
+import aboutImage from "/assets/about/me_with_tree.webp";
 import GT_logo_desktop from "/assets/about/GT_logo_desktop.png";
 import GT_logo_mobile from "/assets/about/GT_logo_mobile.png";
 import hobby_icon from "/assets/about/hobbies.png";
