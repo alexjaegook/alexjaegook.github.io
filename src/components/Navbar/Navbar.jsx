@@ -42,7 +42,7 @@ export const Navbar = () => {
             <a href="#contact">Contact</a>
           </li>
           <li>
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+            <a href="/resume.pdf" data-goatcounter-click="resume-navbar" target="_blank" rel="noopener noreferrer">Resume</a>
           </li>
         </ul>
       </div>

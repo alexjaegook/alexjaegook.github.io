@@ -16,7 +16,7 @@ export const Hero = () => {
           <a href="mailto:alexjaegook@gmail.com" className={styles.contactBtn}>
             Contact Me
           </a>
-          <a href="/resume.pdf" className={styles.resumeBtn} target="_blank" rel="noopener noreferrer">
+          <a href="/resume.pdf" data-goatcounter-click="resume-hero" className={styles.resumeBtn} target="_blank" rel="noopener noreferrer">
             Resume
           </a>
         </div>
